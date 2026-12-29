@@ -1,0 +1,38 @@
+# Compiled Java class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Virtual machine crash logs
+hs_err_pid*
+replay_pid*
+
+# Build directories
+bin/
+out/
+build/
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Python local preview cache & runtime data
+__pycache__/
+*.pyc
+data/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
